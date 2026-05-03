@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 40px;
+    transition: background-color 0.2s; 
+}
+
+.section {
+    margin-bottom: 50px;
+    padding: 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+#score {
+    font-size: 2rem;
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+.green { color: green; }
+.red { color: red; }
+
+#area {
+    width: 500px;
+    height: 500px;
+    border: 3px solid #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f9f9f9;
+}
+
+#coords {
+    font-size: 1.5rem;
+    pointer-events: none; 
+}
+
+input {
+    padding: 10px;
+    width: 250px;
+    font-size: 1rem;
+}
